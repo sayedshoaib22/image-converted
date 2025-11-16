@@ -1,0 +1,5 @@
+{
+  "name": "Simple Cloud - Image Storage",
+  "description": "A React-based frontend for an image storage application featuring simulated email OTP authentication, storage quotas, automatic image compression preview, and sharing capabilities. All data is managed locally in the browser.",
+  "requestFramePermissions": []
+}
